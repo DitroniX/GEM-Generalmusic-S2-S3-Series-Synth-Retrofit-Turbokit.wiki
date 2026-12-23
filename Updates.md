@@ -1,5 +1,9 @@
 # Updates to the GEM S2/S3 Retrofit project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to GEM S2/S3 Retrofit, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
